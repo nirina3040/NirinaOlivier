@@ -223,6 +223,17 @@ export class ProjectsComponent implements OnInit {
     liveUrl: 'https://rno-soap-socket.onrender.com/',
     featured: false,
     createdAt: new Date('2026-09-16')
+  },
+    {
+    _id: '14',
+    title: 'DÉPÔT MÉDICAL',
+    description: 'Application web PWA de gestion de dépôt médical et de pharmacie en gros (commandes, workflow logistique temps réel, gestion de stock FEFO, lots, inventaires, retours/avoirs, fournisseurs et facturation) développée avec Angular 17, Node.js/Express, Socket.IO et PostgreSQL.',
+    imageUrl: 'assets/medical.png',
+    technologies: ['Angular', 'Node.js', 'Express', 'Socket.IO', 'PostgreSQL'],
+    githubUrl: 'https://github.com/nirina3040/depot_medical.git',
+    liveUrl: 'https://youtu.be/FKkxIl0ekI0',
+    featured: true,
+    createdAt: new Date('2026-12-10')
   }
   ];
 }
